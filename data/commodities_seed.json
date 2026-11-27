@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "currencyNote": "All values are integers in Bronze Prutah. 4 Prutah = 1 Silver Shekel. 40 Prutah = 1 Gold Stater.",
+  "marketIndexOrder": [
+    "M-1",
+    "M0",
+    "M+1",
+    "M+2",
+    "M+3"
+  ],
+  "commodities": [
+    {
+      "id": "cedar_timber",
+      "displayName": "Cedar Timber",
+      "originZone": "InnerCity",
+      "primaryUses": "Ships, High-end construction",
+      "baseBuyPrutah": 8,
+      "baseSellPrutah": 9,
+      "marketPricesPrutah": [
+        6,
+        8,
+        8,
+        10,
+        11
+      ],
+      "baseDailyStock": 6
+    },
+    {
+      "id": "wood",
+      "displayName": "Wood",
+      "originZone": "InnerCity",
+      "primaryUses": "Boats, Kiln fuel, Tools",
+      "baseBuyPrutah": 1,
+      "baseSellPrutah": 2,
+      "marketPricesPrutah": [
+        1,
+        1,
+        2,
+        3,
+        4
+      ],
+      "baseDailyStock": 16
+    },
+    {
+      "id": "gem_stones",
+      "displayName": "Gem stones",
+      "originZone": "InnerCity",
+      "primaryUses": "Jewellery, Ornaments",
+      "baseBuyPrutah": 4,
+      "baseSellPrutah": 5,
+      "marketPricesPrutah": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseDailyStock": 8
+    },
+    {
+      "id": "raw_hides_fur",
+      "displayName": "Raw Hides / Fur",
+      "originZone": "InnerCity",
+      "primaryUses": "Processed Leather",
+      "baseBuyPrutah": 2,
+      "baseSellPrutah": 3,
+      "marketPricesPrutah": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "baseDailyStock": 12
+    },
+    {
+      "id": "murex_sea_snails",
+      "displayName": "Murex Sea Snails",
+      "originZone": "InnerCity",
+      "primaryUses": "Tyrian Purple Dye",
+      "baseBuyPrutah": 2,
+      "baseSellPrutah": 3,
+      "marketPricesPrutah": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "baseDailyStock": 10
+    },
+    {
+      "id": "bronze",
+      "displayName": "Bronze",
+      "originZone": "NorthPort_Sidon",
+      "primaryUses": "Bronze alloys",
+      "baseBuyPrutah": 6,
+      "baseSellPrutah": 7,
+      "marketPricesPrutah": [
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "baseDailyStock": 8
+    },
+    {
+      "id": "copper",
+      "displayName": "Copper",
+      "originZone": "NorthPort_Sidon",
+      "primaryUses": "Jewellery",
+      "baseBuyPrutah": 4,
+      "baseSellPrutah": 5,
+      "marketPricesPrutah": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseDailyStock": 10
+    },
+    {
+      "id": "iron",
+      "displayName": "Iron",
+      "originZone": "NorthPort_Sidon",
+      "primaryUses": "Tools, Weapons, Glass pipes",
+      "baseBuyPrutah": 3,
+      "baseSellPrutah": 4,
+      "marketPricesPrutah": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "baseDailyStock": 12
+    },
+    {
+      "id": "lead",
+      "displayName": "Lead",
+      "originZone": "NorthPort_Sidon",
+      "primaryUses": "Ship building, anchors",
+      "baseBuyPrutah": 2,
+      "baseSellPrutah": 3,
+      "marketPricesPrutah": [
+        2,
+        2,
+        3,
+        4,
+        5
+      ],
+      "baseDailyStock": 12
+    },
+    {
+      "id": "alchemy",
+      "displayName": "Alchemy",
+      "originZone": "SouthPort_Melqart",
+      "primaryUses": "Dyeing, Leather tanning",
+      "baseBuyPrutah": 4,
+      "baseSellPrutah": 5,
+      "marketPricesPrutah": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseDailyStock": 12
+    },
+    {
+      "id": "pigments",
+      "displayName": "Pigments",
+      "originZone": "SouthPort_Melqart",
+      "primaryUses": "Textile, dyeing",
+      "baseBuyPrutah": 4,
+      "baseSellPrutah": 5,
+      "marketPricesPrutah": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseDailyStock": 10
+    },
+    {
+      "id": "aromatics",
+      "displayName": "Aromatics",
+      "originZone": "SouthPort_Melqart",
+      "primaryUses": "Perfume, incense",
+      "baseBuyPrutah": 2,
+      "baseSellPrutah": 3,
+      "marketPricesPrutah": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "baseDailyStock": 12
+    },
+    {
+      "id": "textiles",
+      "displayName": "Textiles",
+      "originZone": "SouthPort_Melqart",
+      "primaryUses": "Garments, Ship Sails",
+      "baseBuyPrutah": 2,
+      "baseSellPrutah": 3,
+      "marketPricesPrutah": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "baseDailyStock": 12
+    }
+  ]
+}

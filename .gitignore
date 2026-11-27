@@ -1,0 +1,32 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE & OS
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+.DS_Store
+Thumbs.db
+
+# Keep GitHub LFS tiny: ignore re-downloadable Asset Store plugin folders
+# (Re-import from Unity Package Manager -> My Assets on a fresh clone)
+/Assets/Plugins/Sirenix/
+/Assets/Plugins/Pixel Crushers/
+/Assets/FlatKit/
+/Assets/Feel/

@@ -24,9 +24,20 @@
 .DS_Store
 Thumbs.db
 
-# Keep GitHub LFS tiny: ignore re-downloadable Asset Store plugin folders
-# (Re-import from Unity Package Manager -> My Assets on a fresh clone)
+# Keep GitHub LFS tiny: ignore re-downloadable Asset Store plugin folders & their .meta files
 /Assets/Plugins/Sirenix/
+/Assets/Plugins/Sirenix.meta
 /Assets/Plugins/Pixel Crushers/
+/Assets/Plugins/Pixel Crushers.meta
+/Assets/Plugins.meta
 /Assets/FlatKit/
+/Assets/FlatKit.meta
 /Assets/Feel/
+/Assets/Feel.meta
+/Assets/Editor Default Resources/
+/Assets/Editor Default Resources.meta
+/Assets/Gizmos/
+/Assets/Gizmos.meta
+
+# Local reference assets (already backed up on Google Drive)
+/Board game files/
